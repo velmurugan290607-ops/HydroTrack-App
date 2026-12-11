@@ -1,0 +1,19 @@
+
+{
+  "name": "HydroTrack - Smart Water Reminder",
+  "short_name": "HydroTrack",
+  "description": "Smart water drinking reminder application",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef8fa",
+  "theme_color": "#087e8b",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
