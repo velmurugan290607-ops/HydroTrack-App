@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef8fa;
+    color: #183b45;
+}
+
+header {
+    background: linear-gradient(135deg, #087e8b, #05b8c5);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    margin: 25px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 80, 100, 0.08);
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #087e8b;
+}
+
+.water-circle {
+    width: 170px;
+    height: 170px;
+    border: 9px solid #05b8c5;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #087e8b;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.water-circle small {
+    font-size: 13px;
+}
+
+#progressText {
+    text-align: center;
+    margin: 15px 0;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #05616c;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbdde0;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+#nextReminder {
+    color: #087e8b;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #648087;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}

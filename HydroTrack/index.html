@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HydroTrack - Water Reminder</title>
+
+    <meta name="theme-color" content="#087E8B">
+    <meta name="description" content="Smart water drinking reminder app">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>💧 HydroTrack</h1>
+        <p>Your Smart Water Reminder</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Water Intake -->
+        <section class="card">
+
+            <h2>Today's Water Intake</h2>
+
+            <div class="water-circle">
+                <span id="waterCount">0</span>
+                <small> / <span id="waterGoal">8</span> glasses</small>
+            </div>
+
+            <p id="progressText">Start drinking water!</p>
+
+            <button id="addWaterBtn">+ Add Water</button>
+
+        </section>
+
+
+        <!-- Reminder Settings -->
+        <section class="card">
+
+            <h2>Reminder Settings</h2>
+
+            <label for="startTime">Start Time</label>
+            <input type="time" id="startTime" value="08:00">
+
+            <label for="endTime">End Time</label>
+            <input type="time" id="endTime" value="22:00">
+
+            <label for="interval">Custom Reminder Interval (Minutes)</label>
+
+            <input
+                type="number"
+                id="interval"
+                value="60"
+                min="1"
+                max="60"
+                step="1"
+                placeholder="Enter 1 to 60 minutes"
+            >
+
+            <small>Enter any number between 1 and 60 minutes.</small>
+
+            <label for="goal">Daily Glass Goal</label>
+
+            <input
+                type="number"
+                id="goal"
+                value="8"
+                min="1"
+                max="30"
+            >
+
+            <button id="saveSettingsBtn">Save Settings</button>
+
+        </section>
+
+
+        <!-- Notifications -->
+        <section class="card">
+
+            <h2>Notifications</h2>
+
+            <button id="enableNotificationBtn">
+                Enable Notifications
+            </button>
+
+            <p id="notificationStatus">
+                Notifications are not enabled.
+            </p>
+
+        </section>
+
+
+        <!-- Next Reminder -->
+        <section class="card">
+
+            <h2>Next Reminder</h2>
+
+            <p id="nextReminder">Not scheduled</p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>Stay Hydrated 💧 Stay Healthy</p>
+        <p>HydroTrack © 2026</p>
+
+    </footer>
+
+
+    <!-- Service Worker -->
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("./service-worker.js")
+                .catch(error => console.error("Service Worker Error:", error));
+        }
+    </script>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
